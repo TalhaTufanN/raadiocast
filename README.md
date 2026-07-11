@@ -1,22 +1,20 @@
 <div align="center">
-  <h1>📻 Raadiocast</h1>
-  <p><b>Live radio & podcasts, reimagined.</b> Stream your favorite stations, discover new shows, build your library, and sign in with Google — a fast, modern React Native audio app.</p>
 
-  <p>
-    <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-    <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
-    <img src="https://img.shields.io/badge/Google_Sign--In-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  </p>
+# Raadiocast
 
-  <p>
-    <img src="https://img.shields.io/badge/Google_Play-Closed_Beta-414141?style=for-the-badge&logo=googleplay&logoColor=white" />
-    <a href="https://raadiocast.gwrlabs.com"><img src="https://img.shields.io/badge/Website-raadiocast.gwrlabs.com-0A66C2?style=for-the-badge" /></a>
-  </p>
+Radio & podcast streaming app built with React Native — stream live stations,
+discover new shows, build a library, and sign in with Google.
+
+<p>
+  <img src="https://img.shields.io/badge/Google_Play-closed_beta-414141?style=flat-square&logo=googleplay&logoColor=white" />
+  <a href="https://raadiocast.gwrlabs.com"><img src="https://img.shields.io/badge/website-raadiocast.gwrlabs.com-0A66C2?style=flat-square" /></a>
+</p>
+
 </div>
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 <div align="center">
   <img src="./screenshots/RadioScreen-portrait.png" width="230" alt="Radio"/>
@@ -31,33 +29,29 @@
 
 ---
 
-## ✨ Features
+## Features
 
-- **🎙️ Live radio** — smooth, low-latency streaming of your favorite stations.
-- **🎧 Podcasts** — browse and play podcast shows alongside live radio.
-- **🧭 Discover** — find new stations and content in a clean, curated feed.
-- **📚 Library** — save and organize the stations and shows you love.
-- **🔐 Google Sign-In** — one-tap authentication.
-- **📶 Offline-aware** — network state handling so the player degrades gracefully.
+- Live radio streaming with low-latency playback
+- Podcast shows browsable alongside live radio
+- Discover feed for finding new stations and content
+- Personal library to save and organize stations and shows
+- Google Sign-In for one-tap authentication
+- Connectivity-aware playback that degrades gracefully offline
+
+## Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Sign--In-4285F4?style=flat-square&logo=google&logoColor=white" />
+</p>
+
+React Native · Expo · React Navigation · Google Sign-In · AsyncStorage · NetInfo
+
+## About
+
+Raadiocast is one of the products I build at [GWR Labs](https://gwrlabs.com). The source is private; the Android app is currently in closed beta on Google Play. More at [raadiocast.gwrlabs.com](https://raadiocast.gwrlabs.com).
 
 ---
 
-## 🧰 Tech Stack
-
-| Area | Tech |
-|---|---|
-| Framework | React Native + Expo |
-| Auth | Google Sign-In |
-| Navigation | React Navigation (Bottom Tabs) |
-| Storage | AsyncStorage |
-| Networking | NetInfo (connectivity) |
-
----
-
-## 🔒 About the source
-
-Raadiocast is a commercial product by [**GWR Labs**](https://gwrlabs.com). Source code is private; the Android app is currently in **closed beta on Google Play**. Learn more at [raadiocast.gwrlabs.com](https://raadiocast.gwrlabs.com). This repository is a showcase.
-
-<div align="center">
-  <sub>Built by <a href="https://github.com/TalhaTufanN">Talha Tufan</a> · <a href="https://gwrlabs.com">GWR Labs</a> · contact@gwrlabs.com</sub>
-</div>
+<sub>Built by <a href="https://github.com/TalhaTufanN">Talha Tufan</a> · <a href="https://gwrlabs.com">GWR Labs</a> · contact@gwrlabs.com</sub>
